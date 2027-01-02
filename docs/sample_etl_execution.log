@@ -1,0 +1,83 @@
+2027-01-02 15:44:29 | INFO | __main__ | =================================================================
+2027-01-02 15:44:29 | INFO | __main__ | NOVAMART DATA WAREHOUSE ETL PIPELINE
+2027-01-02 15:44:29 | INFO | __main__ | =================================================================
+2027-01-02 15:44:29 | INFO | src.db_manager | Database connection pools initialized successfully
+2027-01-02 15:44:29 | INFO | __main__ | -----------------------------------------------------------------
+2027-01-02 15:44:29 | INFO | __main__ | Executing DateETL
+2027-01-02 15:44:29 | INFO | DateETL | ETL started
+2027-01-02 15:44:29 | INFO | DateETL | Extraction started
+2027-01-02 15:44:29 | INFO | DateETL | Extracted 1 records
+2027-01-02 15:44:29 | INFO | DateETL | Transformation started
+2027-01-02 15:44:29 | INFO | DateETL | Generated calendar from 2025-01-01 to 2026-06-30
+2027-01-02 15:44:29 | INFO | DateETL | Transformed 546 records
+2027-01-02 15:44:29 | INFO | DateETL | Loading started
+2027-01-02 15:44:29 | INFO | DateETL | Loaded 546 records
+2027-01-02 15:44:29 | INFO | DateETL | ETL completed successfully
+2027-01-02 15:44:29 | INFO | DateETL | Execution metrics: {'extracted': 1, 'transformed': 546, 'loaded': 546, 'duration_seconds': 0.0281}
+2027-01-02 15:44:29 | INFO | __main__ | -----------------------------------------------------------------
+2027-01-02 15:44:29 | INFO | __main__ | Executing CustomerETL
+2027-01-02 15:44:29 | INFO | CustomerETL | ETL started
+2027-01-02 15:44:29 | INFO | CustomerETL | Extraction started
+2027-01-02 15:44:29 | INFO | CustomerETL | Extracted 258 records
+2027-01-02 15:44:29 | INFO | CustomerETL | Transformation started
+2027-01-02 15:44:29 | INFO | CustomerETL | Duplicate customers removed: 8
+2027-01-02 15:44:29 | INFO | CustomerETL | Missing emails detected: 20
+2027-01-02 15:44:29 | INFO | CustomerETL | Customer names normalized: 34
+2027-01-02 15:44:29 | INFO | CustomerETL | Transformed 250 records
+2027-01-02 15:44:29 | INFO | CustomerETL | Loading started
+2027-01-02 15:44:29 | INFO | CustomerETL | New customers inserted: 0
+2027-01-02 15:44:29 | INFO | CustomerETL | SCD Type 2 updates: 0
+2027-01-02 15:44:29 | INFO | CustomerETL | Unchanged customers: 250
+2027-01-02 15:44:29 | INFO | CustomerETL | Loaded 0 records
+2027-01-02 15:44:29 | INFO | CustomerETL | ETL completed successfully
+2027-01-02 15:44:29 | INFO | CustomerETL | Execution metrics: {'extracted': 258, 'transformed': 250, 'loaded': 0, 'duration_seconds': 0.0126, 'duplicates_removed': 8, 'missing_emails': 20, 'names_cleaned': 34, 'new_customers': 0, 'scd2_updates': 0, 'unchanged_customers': 250}
+2027-01-02 15:44:29 | INFO | __main__ | -----------------------------------------------------------------
+2027-01-02 15:44:29 | INFO | __main__ | Executing ProductETL
+2027-01-02 15:44:29 | INFO | ProductETL | ETL started
+2027-01-02 15:44:29 | INFO | ProductETL | Extraction started
+2027-01-02 15:44:29 | INFO | ProductETL | Extracted 80 records
+2027-01-02 15:44:29 | INFO | ProductETL | Transformation started
+2027-01-02 15:44:29 | INFO | ProductETL | Product names normalized: 8
+2027-01-02 15:44:29 | INFO | ProductETL | Transformed 80 records
+2027-01-02 15:44:29 | INFO | ProductETL | Loading started
+2027-01-02 15:44:29 | INFO | ProductETL | Loaded 80 records
+2027-01-02 15:44:29 | INFO | ProductETL | ETL completed successfully
+2027-01-02 15:44:29 | INFO | ProductETL | Execution metrics: {'extracted': 80, 'transformed': 80, 'loaded': 80, 'duration_seconds': 0.0152, 'names_cleaned': 8}
+2027-01-02 15:44:29 | INFO | __main__ | -----------------------------------------------------------------
+2027-01-02 15:44:29 | INFO | __main__ | Executing StoreETL
+2027-01-02 15:44:29 | INFO | StoreETL | ETL started
+2027-01-02 15:44:29 | INFO | StoreETL | Extraction started
+2027-01-02 15:44:29 | INFO | StoreETL | Extracted 12 records
+2027-01-02 15:44:29 | INFO | StoreETL | Transformation started
+2027-01-02 15:44:29 | INFO | StoreETL | Transformed 12 records
+2027-01-02 15:44:29 | INFO | StoreETL | Loading started
+2027-01-02 15:44:29 | INFO | StoreETL | Loaded 12 records
+2027-01-02 15:44:29 | INFO | StoreETL | ETL completed successfully
+2027-01-02 15:44:29 | INFO | StoreETL | Execution metrics: {'extracted': 12, 'transformed': 12, 'loaded': 12, 'duration_seconds': 0.009}
+2027-01-02 15:44:29 | INFO | __main__ | -----------------------------------------------------------------
+2027-01-02 15:44:29 | INFO | __main__ | Executing SalesETL
+2027-01-02 15:44:29 | INFO | SalesETL | ETL started
+2027-01-02 15:44:29 | INFO | SalesETL | Extraction started
+2027-01-02 15:44:29 | INFO | SalesETL | Extracted 2455 records
+2027-01-02 15:44:29 | INFO | SalesETL | Transformation started
+2027-01-02 15:44:29 | INFO | SalesETL | Negative discounts corrected: 49
+2027-01-02 15:44:29 | INFO | SalesETL | Duplicate customer references resolved: 62
+2027-01-02 15:44:29 | INFO | SalesETL | Total revenue calculated: 6949881.37
+2027-01-02 15:44:29 | INFO | SalesETL | Transformed 2455 records
+2027-01-02 15:44:29 | INFO | SalesETL | Loading started
+2027-01-02 15:44:29 | INFO | SalesETL | Loaded 2455 records
+2027-01-02 15:44:29 | INFO | SalesETL | ETL completed successfully
+2027-01-02 15:44:29 | INFO | SalesETL | Execution metrics: {'extracted': 2455, 'transformed': 2455, 'loaded': 2455, 'duration_seconds': 0.1741, 'negative_discounts_corrected': 49, 'duplicate_customer_references': 62, 'total_revenue': '6949881.37'}
+2027-01-02 15:44:29 | INFO | __main__ | =================================================================
+2027-01-02 15:44:29 | INFO | __main__ | PIPELINE EXECUTION SUMMARY
+2027-01-02 15:44:29 | INFO | __main__ | =================================================================
+2027-01-02 15:44:29 | INFO | __main__ | DateETL | Extracted: 1 | Transformed: 546 | Loaded: 546 | Duration: 0.0281 seconds
+2027-01-02 15:44:29 | INFO | __main__ | CustomerETL | Extracted: 258 | Transformed: 250 | Loaded: 0 | Duration: 0.0126 seconds
+2027-01-02 15:44:29 | INFO | __main__ | ProductETL | Extracted: 80 | Transformed: 80 | Loaded: 80 | Duration: 0.0152 seconds
+2027-01-02 15:44:29 | INFO | __main__ | StoreETL | Extracted: 12 | Transformed: 12 | Loaded: 12 | Duration: 0.0090 seconds
+2027-01-02 15:44:29 | INFO | __main__ | SalesETL | Extracted: 2455 | Transformed: 2455 | Loaded: 2455 | Duration: 0.1741 seconds
+2027-01-02 15:44:29 | INFO | __main__ | -----------------------------------------------------------------
+2027-01-02 15:44:29 | INFO | __main__ | Total execution time: 0.4639 seconds
+2027-01-02 15:44:29 | INFO | __main__ | Pipeline status: SUCCESS
+2027-01-02 15:44:29 | INFO | __main__ | Total elapsed time: 0.4642 seconds
+2027-01-02 15:44:29 | INFO | __main__ | =================================================================
